@@ -1,49 +1,10 @@
-team,importance,status
-Inter,0.9,out
-Real Madrid,0.95,out
-Ath Madrid,0.75,out
-Inter,0.65,out
-Ath Bilbao,0.55,out
-Atalanta,0.65,out
-Villarreal,0.55,out
-Napoli,0.75,out
-Inter,0.55,out
-Dortmund,0.25,out
-Newcastle,0.75,out
-Barcelona,0.95,out
-PSV Eindhoven,0.65,out
-Man City,0.6,doubtful
-Ein Frankfurt,0.7,out
-Juventus,0.55,out
-Chelsea,0.35,out
-Ajax,0.75,out
-Paris SG,0.75,minor
-Barcelona,0.65,doubtful
-Bayern Munich,0.35,doubtful
-Benfica,0.75,out
-Benfica,0.55,out
-Atalanta,0.75,out
-Villarreal,0.6,out
-Dortmund,0.55,out
-Ajax,0.45,out
-Sp Lisbon,0.75,out
-Barcelona,0.9,out
-Bayern Munich,0.8,out
-Olympiakos,0.7,out
-Barcelona,1.0,out
-Bayern Munich,0.9,out
-Villarreal,0.5,doubtful
-Ath Bilbao,0.55,out
-Bayern Munich,0.55,out
-Chelsea,0.65,out
-Napoli,0.85,minor
-Chelsea,0.85,minor
-Arsenal,1.0,minor
-Paris SG,1.0,out
-Napoli,0.55,doubtful
-Napoli,0.75,doubtful
-Atalanta,0.8,out
-Inter,0.9,out
-Inter,0.9,out
-Real Madrid,0.55,minor
-Liverpool,0.9,minor
+Injuries
+ · CSV
+team,player,importance,status
+Paris SG,Khvicha Kvaratskhelia,0.12,out
+Paris SG,Desire Doue,0.10,out
+Bayern Munich,Harry Kane,0.18,doubtful
+Bayern Munich,Jamal Musiala,0.14,doubtful
+Bayern Munich,Konrad Laimer,0.04,doubtful
+Bayern Munich,Ismael Saibari,0.03,doubtful
+Real Madrid,Rodrygo,0.05,out
